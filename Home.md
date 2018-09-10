@@ -1,1 +1,1 @@
-Welcome to the koto wiki!
+Wiki is located here: https://github.com/KotoDevelopers/docs/wiki
